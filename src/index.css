@@ -1,0 +1,232 @@
+/*all*/
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+a {
+  font-weight: 500;
+  color: white;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow-x:hidden;
+}
+p{
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 24px;
+}
+h1,.logo ,li{
+  font-size: 40px;
+  line-height: 48px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+font-weight: 700;
+}
+li{
+  font-size: 20px;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: white;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+img{
+  width: 100%;
+}
+.bg-blue{
+   background-color: #1abc9c;
+}
+.line{
+  border-bottom: white 5px solid;
+  width: 170px;
+ margin-left: 5px;
+ margin-right: 5px;
+}
+
+.active {
+  background-color: #1abc9c;
+  color: #fff;
+  border-radius: 4px;
+  padding: 10px 12px;
+}
+
+
+
+/*nav*/
+.logo{
+  font-size: 30px;
+}
+.navv{
+  background-color: #2c3e50;
+  color: white;
+}
+
+/*home*/
+.home {
+  background-color: #1abc9c;
+  width: 100%;
+  color: white;
+  padding: 120px;
+  min-height:95vh;
+}
+.img-home{
+  width: 250px;
+}
+
+.home i{
+  color: white;
+}
+
+
+/*about*/
+.about {
+  padding: 170px;
+  min-height: 95vh;
+
+}
+
+/*portfolio*/
+.port{
+  color: #2c3e50;
+  padding: 140px;
+}
+
+.port .line{
+  border-color: #2c3e50;
+}
+.layer{
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  position: absolute;
+  background-color: #1abc9ca6;
+   
+   display: flex;
+  justify-content: center; 
+  align-items: center; 
+ opacity: 0;
+  transition: 0.5s ease;
+}
+
+.img-wrapper:hover .layer {
+  opacity: 1;
+}
+
+.img-wrapper{
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.portfolio{
+  padding: 20px;
+  position: relative;
+ text-align: center;
+ 
+}
+.portfolio img{
+  width: 100%;
+  
+}
+.portfolio i{
+  display: flex; 
+  justify-content: center; 
+  align-items: center;
+}
+/*contact*/
+form{
+  color: #2c3e50 ;
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  margin: 0 auto;
+}
+input{
+  border: none;
+border-bottom: 1px solid #cccccce3; 
+border-radius: 3px; 
+  outline: none;
+  margin: 15px;
+  padding: 10px;
+  width: 100%;
+}
+.input-box{
+  width: 100%;
+}
+
+
+/*footer*/
+.foot{
+    background-color: #2c3e50;
+    color: white;
+
+}
+.footer{
+  width: 100%;
+  bottom: 0;
+  right: 0;
+  left: 0;
+}
+.icon-box{
+
+  border: white solid 1px;
+  border-radius: 50%;
+  margin: 5px;
+  padding: 5px;
+}
+.icons{
+  display: flex;
+  justify-content: center;
+  align-content: center;
+
+}
+.copy{
+  background-color: #1a252f;
+}
+
+
+
